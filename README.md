@@ -22,6 +22,8 @@ Hi!!, I'm from Thailand. Enthusiastic in anything about Computer and Engineering
 
 <p align="center">
   <img height=300 src=https://i.giphy.com/oqXNHVuTCyeqmtRzmX.webp>
-  <img height=300 src=https://i.giphy.com/2zmamokHAKhDiVl8dN.webp>
+  <!-- <img height=300 src=https://i.giphy.com/2zmamokHAKhDiVl8dN.webp> -->
+  <img width="350" height="300" alt="image" src="https://github.com/user-attachments/assets/9bd25d0a-1c1f-4b27-863e-0658e11954cf" />
   <img height=300 src=https://i.giphy.com/6N9sNy67XOyb1dhHdt.webp>
+ 
 </p>
